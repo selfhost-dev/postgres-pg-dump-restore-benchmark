@@ -1,0 +1,8 @@
+.env
+dump_*
+shop.sql
+shop.dump
+shop.tar
+shop_folder/
+list.txt
+part.txt
